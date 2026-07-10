@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Numerix | Your Math Companion</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <div class="header-container">
+        <div class="logo-area">
+            <img src="img/logi.png" alt="Numerix Logo" class="logo-img">
+            
+            <div class="logo-text">
+                    <h1>Numerix</h1>
+                    <p>Inspiring Confidence, One Equation at a Time.</p>
+                </div>
+            </div>
+            <nav>
+                <a href="#" id="link-home" onclick="showPage('home')" class="nav-link active">Home</a>
+                <a href="#" id="link-calculator" onclick="showPage('calculator')" class="nav-link">Calculator</a>
+                <a href="#" id="link-diameter" onclick="showPage('diameter')" class="nav-link">Diameter</a>
+                <a href="#" id="link-area" onclick="showPage('area')" class="nav-link">Area</a>
+                <a href="#" id="link-volume" onclick="showPage('volume')" class="nav-link">Volume</a>
+                <a href="#" id="link-perimeter" onclick="showPage('perimeter')" class="nav-link">Perimeter</a>
+                <a href="#" id="link-about" onclick="showPage('about')" class="nav-link">About</a>
+            </nav>
+        </div>
+    </header>
+
+    <section id="home-page" class="page active">
+        <div class="container">
+            <div class="hero-card">
+                <h2>Welcome to Numerix</h2>
+                <p>Your trusted companion in mastering mathematics. Our platform is designed to make learning math simpler, more engaging, and accessible through interactive lessons, practice exercises, and helpful tools. Whether you're strengthening basic concepts or tackling advanced topics, Numerix is here to build your confidence and guide you toward success—one equation at a time.</p>
+                <div class="quick-nav-grid">
+                    <button class="btn-quick" onclick="showPage('calculator')">Launch Calculator </button>
+                    <button class="btn-quick" onclick="showPage('diameter')">Diameter Hub</button>
+                    <button class="btn-quick" onclick="showPage('area')">Area Formulas</button>
+                    <button class="btn-quick" onclick="showPage('volume')">Volume Solvers</button>
+                    <button class="btn-quick" onclick="showPage('perimeter')">Perimeter Desk</button>
+                </div>
+            </div>
+
+            <h2 class="section-headline">Overview of Specialized Engines</h2>
+            <div class="engine-grid">
+                <div class="engine-card">
+                    <h3><span>◯</span> General Scientific Calculator</h3>
+                    <p>Features full multi-step algorithmic inputs, algebraic square roots, and dynamic parenthetical groupings on its own dedicated sub-view.</p>
+                </div>
+                <div class="engine-card">
+                    <h3><span>◯</span> Diameter Computing Module</h3>
+                    <p>Provides exact conversions for circles. By calculating backwards from a known circumference or stretching out a given radius, it calculates clean geometric linear metrics using precise floating decimals.</p>
+                </div>
+                <div class="engine-card">
+                    <h3><span>◯</span> 2D Space Area Engines</h3>
+                    <p>Includes dedicated calculation cards for Rectangles, Squares, Triangles, Circles, Parallelograms, and Trapezoids, ideal for parsing total area footprints effortlessly with built-in real-time solution structures.</p>
+                </div>
+                <div class="engine-card">
+                    <h3><span>◯</span> 3D Dimensional Volume Matrix</h3>
+                    <p>Calculates exact volumetric capacity across Cubes, Cylinders, Spheres, Cones, and Rectangular Prisms. Eliminates manual formula steps to quickly determine structural space occupancy limits.</p>
+                </div>
+                <div class="engine-card">
+                    <h3><span>◯</span> Perimeter & Boundary Tracking</h3>
+                    <p>Calculates the exact total outer boundary lines for polygons and geometric curves. Ideal for calculating running perimeters or total outer boundary lines using precise mathematical constant engines.</p>
+                </div>
+            </div>
+
+            <div class="blockquote-area">
+                "Mathematics reveals its secrets only to those who approach it with pure love, for its beauty." — Archimedes
+            </div>
+
+            <h2 class="section-headline">About the Project Architecture</h2>
+            <div class="arch-grid">
+                <div class="arch-col">
+                    <h3>The Vision</h3>
+                    <p>Numerix was built to bridge the gap between static textbook equations and digital implementation. This platform provides students, teachers, and developers with an instantaneous method to calculate structural dimensions without having to re-derive formulas manually. By combining accurate mathematical constants with clean input structures, it eliminates calculation variance and streamlines mathematical workflows.</p>
+                    <h3>The Mission</h3>
+                    <p>Numerix was built with one goal in mind—to empower students through mathematics. By offering accurate calculators and intuitive learning tools, we aim to make math easier to understand, encourage critical thinking, and inspire confidence, one equation at a time.</p>
+
+                </div>
+                <div class="arch-col">
+                    <h3>Core Engine Capabilities</h3>
+                    <ul class="arch-list">
+                        <li><strong>Single-Page Architecture:</strong> Tab configuration for shapes, cleanly showing only one requested layout component at a time.</li>
+                        <li><strong>Precision Computations:</strong> Floating-point calculations locked securely using JavaScript's configurations.</li>
+                        <li><strong>Textbook Render Matrix:</strong> Formula notation stylized cleanly on-screen for direct correlation with physical geometry material.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <h2 class="section-headline">Platform Document Directory</h2>
+            <table class="requirement-table">
+                <thead>
+                    <tr>
+                        <th>Page</th>
+                        <th>Description</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td><strong>Home</strong></td><td>Introduction about the website</td></tr>
+                    <tr><td><strong>Calculator</strong></td><td>Scientific Calculator View</td></tr>
+                    <tr><td><strong>Diameter</strong></td><td>Diameter-related formulas</td></tr>
+                    <tr><td><strong>Area</strong></td><td>Area formulas (6 Calculators)</td></tr>
+                    <tr><td><strong>Volume</strong></td><td>Volume formulas (5 Calculators)</td></tr>
+                    <tr><td><strong>Perimeter</strong></td><td>Perimeter formulas (5 Calculators)</td></tr>
+                    <tr><td><strong>About</strong></td><td>Programmer information with photo</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+
+    <section id="calculator-page" class="page">
+        <div class="container flex-page">
+            <h2 class="section-headline" style="width:100%; text-align:center;">Scientific Calculator</h2>
+ <p class="calculator-description">
+    Solve advanced mathematical and scientific calculations with precision.
+</p>
+
+<div class="divider"></div>
+
+            <div class="floating-calc">
+                <div class="calc-screen"><input type="text" id="calc-display" readonly placeholder="0"></div>
+                <div class="calc-buttons">
+                    <button class="btn-clear" onclick="clearCalc()">C</button>
+                    <button class="btn-op" onclick="pressCalc('(')">(</button>
+                    <button class="btn-op" onclick="pressCalc(')')">)</button>
+                    <button class="btn-op" onclick="pressCalc('/')">÷</button>
+                    <button onclick="pressCalc('7')">7</button>
+                    <button onclick="pressCalc('8')">8</button>
+                    <button onclick="pressCalc('9')">9</button>
+                    <button class="btn-op" onclick="pressCalc('*')">×</button>
+                    <button onclick="pressCalc('4')">4</button>
+                    <button onclick="pressCalc('5')">5</button>
+                    <button onclick="pressCalc('6')">6</button>
+                    <button class="btn-op" onclick="pressCalc('-')">−</button>
+                    <button onclick="pressCalc('1')">1</button>
+                    <button onclick="pressCalc('2')">2</button>
+                    <button onclick="pressCalc('3')">3</button>
+                    <button class="btn-op" onclick="pressCalc('+')">+</button>
+                    <button onclick="pressCalc('0')">0</button>
+                    <button onclick="pressCalc('.')">.</button>
+                    <button class="btn-op" onclick="pressCalc('%')">%</button>
+                    <button class="btn-op" onclick="calcSpecial('sqrt')">√</button>
+                    <button class="btn-op" style="grid-column: span 2;" onclick="pressCalc('**')">xʸ (Exp)</button>
+                    <button class="btn-equal" style="grid-column: span 2;" onclick="solveCalc()">=</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="diameter-page" class="page">
+        <div class="container">
+            <h2 class="section-headline">Diameter Formulas</h2>
+            <p class="calculator-description">
+    Quickly calculate the diameter using a circle's radius or circumference.
+</p>
+
+<div class="divider"></div>
+
+            <div class="grid">
+                <div class="card">
+                    <h3>Diameter from Radius</h3>
+                    <p class="school-formula">d = 2r</p>
+                    <label>Radius (r):</label>
+                    <input type="number" id="diam-r-in">
+                    <button onclick="calcDiamFromRadius()">Solve</button>
+                    <div class="output" id="diam-r-out">Result: </div>
+                </div>
+                <div class="card">
+                    <h3>Diameter from Circumference</h3>
+                    <p class="school-formula">d = C / &pi;</p>
+                    <label>Circumference (C):</label>
+                    <input type="number" id="diam-c-in">
+                    <button onclick="calcDiamFromCirc()">Solve</button>
+                    <div class="output" id="diam-c-out">Result: </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="area-page" class="page">
+        <div class="container">
+            <h2 class="section-headline">Area Formulas</h2>
+           <p class="calculator-description">
+    Calculate the area of various geometric shapes with speed and accuracy.
+</p>
+
+<div class="divider"></div>
+
+            <div class="grid">
+                <div class="card">
+                    <h3>Rectangle</h3>
+                    <p class="school-formula">A = l &times; w</p>
+                    <label>Length (l):</label><input type="number" id="area-rect-l">
+                    <label>Width (w):</label><input type="number" id="area-rect-w">
+                    <button onclick="calcAreaRect()">Solve</button>
+                    <div class="output" id="area-rect-out">Result: </div>
+                </div>
+                <div class="card">
+                    <h3>Square</h3>
+                    <p class="school-formula">A = s²</p>
+                    <label>Side (s):</label><input type="number" id="area-sq-s">
+                    <button onclick="calcAreaSquare()">Solve</button>
+                    <div class="output" id="area-sq-out">Result: </div>
+                </div>
+                <div class="card">
+                    <h3>Triangle</h3>
+                    <p class="school-formula">A = (b &times; h) / 2</p>
+                    <label>Base (b):</label><input type="number" id="area-tri-b">
+                    <label>Height (h):</label><input type="number" id="area-tri-h">
+                    <button onclick="calcAreaTri()">Solve</button>
+                    <div class="output" id="area-tri-out">Result: </div>
+                </div>
+                <div class="card">
+                    <h3>Circle</h3>
+                    <p class="school-formula">A = &pi;r²</p>
+                    <label>Radius (r):</label><input type="number" id="area-circ-r">
+                    <button onclick="calcAreaCirc()">Solve</button>
+                    <div class="output" id="area-circ-out">Result: </div>
+                </div>
+                <div class="card">
+                    <h3>Parallelogram</h3>
+                    <p class="school-formula">A = b &times; h</p>
+                    <label>Base (b):</label><input type="number" id="area-paral-b">
+                    <label>Height (h):</label><input type="number" id="area-paral-h">
+                    <button onclick="calcAreaParal()">Solve</button>
+                    <div class="output" id="area-paral-out">Result: </div>
+                </div>
+                <div class="card">
+                    <h3>Trapezoid</h3>
+                    <p class="school-formula">A = ((a + b) &times; h) / 2</p>
+                    <label>Base a:</label><input type="number" id="area-trap-a">
+                    <label>Base b:</label><input type="number" id="area-trap-b">
+                    <label>Height (h):</label><input type="number" id="area-trap-h">
+                    <button onclick="calcAreaTrap()">Solve</button>
+                    <div class="output" id="area-trap-out">Result: </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="volume-page" class="page">
+        <div class="container">
+            <h2 class="section-headline">Volume Formulas</h2>
+            <p class="calculator-description">
+    Compute the volume of three-dimensional shapes in just a few clicks.
+</p>
+
+<div class="divider"></div>
+
+            <div class="grid">
+                <div class="card">
+                    <h3>Cube</h3>
+                    <p class="school-formula">V = s³</p>
+                    <label>Side (s):</label><input type="number" id="vol-cube-s">
+                    <button onclick="calcVolCube()">Solve</button>
+                    <div class="output" id="vol-cube-out">Result: </div>
+                </div>
+                <div class="card">
+                    <h3>Cylinder</h3>
+                    <p class="school-formula">V = &pi;r²h</p>
+                    <label>Radius (r):</label><input type="number" id="vol-cyl-r">
+                    <label>Height (h):</label><input type="number" id="vol-cyl-h">
+                    <button onclick="calcVolCyl()">Solve</button>
+                    <div class="output" id="vol-cyl-out">Result: </div>
+                </div>
+                <div class="card">
+                    <h3>Cone</h3>
+                    <p class="school-formula">V = (1/3)&pi;r²h</p>
+                    <label>Radius (r):</label><input type="number" id="vol-cone-r">
+                    <label>Height (h):</label><input type="number" id="vol-cone-h">
+                    <button onclick="calcVolCone()">Solve</button>
+                    <div class="output" id="vol-cone-out">Result: </div>
+                </div>
+                <div class="card">
+                    <h3>Sphere</h3>
+                    <p class="school-formula">V = (4/3)&pi;r³</p>
+                    <label>Radius (r):</label><input type="number" id="vol-sph-r">
+                    <button onclick="calcVolSph()">Solve</button>
+                    <div class="output" id="vol-sph-out">Result: </div>
+                </div>
+                <div class="card">
+                    <h3>Rectangular Prism</h3>
+                    <p class="school-formula">V = l &times; w &times; h</p>
+                    <label>Length (l):</label><input type="number" id="vol-prism-l">
+                    <label>Width (w):</label><input type="number" id="vol-prism-w">
+                    <label>Height (h):</label><input type="number" id="vol-prism-h">
+                    <button onclick="calcVolPrism()">Solve</button>
+                    <div class="output" id="vol-prism-out">Result: </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="perimeter-page" class="page">
+        <div class="container">
+            <h2 class="section-headline">Perimeter Formulas</h2>
+            <p class="calculator-description">
+    Find the perimeter of geometric figures quickly and accurately.
+</p>
+
+<div class="divider"></div>
+
+            <div class="grid">
+                <div class="card">
+                    <h3>Rectangle</h3>
+                    <p class="school-formula">P = 2(l + w)</p>
+                    <label>Length (l):</label><input type="number" id="per-rect-l">
+                    <label>Width (w):</label><input type="number" id="per-rect-w">
+                    <button onclick="calcPerRect()">Solve</button>
+                    <div class="output" id="per-rect-out">Result: </div>
+                </div>
+                <div class="card">
+                    <h3>Square</h3>
+                    <p class="school-formula">P = 4s</p>
+                    <label>Side (s):</label><input type="number" id="per-sq-s">
+                    <button onclick="calcPerSq()">Solve</button>
+                    <div class="output" id="per-sq-out">Result: </div>
+                </div>
+                <div class="card">
+                    <h3>Triangle</h3>
+                    <p class="school-formula">P = a + b + c</p>
+                    <label>Side a:</label><input type="number" id="per-tri-a">
+                    <label>Side b:</label><input type="number" id="per-tri-b">
+                    <label>Side c:</label><input type="number" id="per-tri-c">
+                    <button onclick="calcPerTri()">Solve</button>
+                    <div class="output" id="per-tri-out">Result: </div>
+                </div>
+                <div class="card">
+                    <h3>Circle (Circumference)</h3>
+                    <p class="school-formula">C = 2&pi;r</p>
+                    <label>Radius (r):</label><input type="number" id="per-circ-r">
+                    <button onclick="calcPerCirc()">Solve</button>
+                    <div class="output" id="per-circ-out">Result: </div>
+                </div>
+                <div class="card">
+                    <h3>Parallelogram</h3>
+                    <p class="school-formula">P = 2(a + b)</p>
+                    <label>Side a:</label><input type="number" id="per-paral-a">
+                    <label>Side b:</label><input type="number" id="per-paral-b">
+                    <button onclick="calcPerParal()">Solve</button>
+                    <div class="output" id="per-paral-out">Result: </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about-page" class="page">
+        <div class="container">
+            <h2 class="section-headline">About the Programmer</h2>
+            <div class="about-card">
+                <div class="profile-frame">
+                    <img src="img/profile.jpg" alt="Programmer Photo" class="profile-pic">
+                    <span class="photo-lbl">[ Programmer Photo ]</span>
+                </div>
+                <div class="about-info">
+                    <h3>Jahaziah Joshah Faith O. Anlagan</h3>
+                    <p class="meta">Grade 10 - Section STE Isaac Newton | Manolo Fortich National High School</p>
+                    <hr>
+                    <h4>Biography</h4>
+                    <p>An aspiring forensic scientist with a deep interest in criminal profiling, forensic psychology, crime scene investigation, and evidence analysis. Passionate about combining science, observation, and critical thinking to understand criminal behavior, solve investigations, and contribute to the pursuit of justice.</p>
+                    
+                    <h4>Skills Learned</h4>
+                    <p>Through learning HTML, CSS, and JavaScript, I developed the skills to create responsive and interactive websites. HTML taught me how to structure web pages, CSS showed me how to design visually appealing and user-friendly interfaces, and JavaScript allowed me to add functionality and dynamic features.</p>
+                    
+                    <h4>Reflection</h4>
+                    <p>Creating this website was both a challenging and rewarding experience. Through this project, I learned how HTML provides the structure of a webpage, CSS enhances its appearance, and JavaScript adds interactivity and functionality. I also improved my problem-solving, debugging, and logical thinking skills while building and testing different mathematical calculators.
+
+This project showed me that web development requires patience, creativity, and attention to detail. Every challenge I encountered became an opportunity to learn something new. Overall, developing Numerix strengthened my confidence in programming and inspired me to continue exploring web development and other areas of technology in the future.</p>
+              </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2026 Numerix. Built for Learning. Designed for Success.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
